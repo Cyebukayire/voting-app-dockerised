@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start:dev": "NODE_ENV=development nodemon --exec babel-node src/index.js",
-    "start:container": "NODE_ENV=container nodemon --exec babel-node src/index.js",
-    "start": "nodemon --exec babel-node src/index.js"
+    "start:dev": "node init && NODE_ENV=development nodemon --exec babel-node src/index.js",
+    "start:container": "node init && NODE_ENV=container nodemon --exec babel-node src/index.js",
+    "start": "node init && NODE_ENV=production nodemon --exec babel-node src/index.js"
   },
   "author": "",
   "license": "ISC",
